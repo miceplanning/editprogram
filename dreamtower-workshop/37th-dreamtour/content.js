@@ -208,7 +208,7 @@ window.CONTENT = {
     }
   ],
   "survey": {
-    "url": "https://forms.gle/ZzBQ2AApYksCrME69",
+    "url": "https://forms.gle/jcFgreDAxHK8DMXA7",
     "duration": "약 3분"
   },
   "flight": {
