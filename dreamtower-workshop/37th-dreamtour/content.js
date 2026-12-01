@@ -12,8 +12,8 @@
 window.CONTENT = {
   "eventName": "2026 드림투어 37회차",
   "eventSubtitle": "제주 드림투어",
-  "date": "2026-12-16",
-  "dateDisplay": "2026년 12월 16일(수)",
+  "date": "2026-12-23",
+  "dateDisplay": "2026년 12월 23일(수)",
   "sectionsEnabled": {
     "rainPlan": false,
     "staff": false,
@@ -52,7 +52,7 @@ window.CONTENT = {
   "schedule": [
     {
       "id": 1,
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "time": "13:30",
       "endTime": null,
       "title": "드림타워 버스 주차장 집결 및 출발",
@@ -76,7 +76,7 @@ window.CONTENT = {
     },
     {
       "id": 2,
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "time": "14:00",
       "endTime": "15:00",
       "title": "1100고지 자유시간 및 눈꽃구경",
@@ -100,7 +100,7 @@ window.CONTENT = {
     },
     {
       "id": 3,
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "time": "15:00",
       "endTime": "15:30",
       "title": "신성의 숲 이동",
@@ -124,7 +124,7 @@ window.CONTENT = {
     },
     {
       "id": 4,
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "time": "15:30",
       "endTime": "17:00",
       "title": "한 해 마무리 실내 레크레이션",
@@ -148,7 +148,7 @@ window.CONTENT = {
     },
     {
       "id": 5,
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "time": "17:00",
       "endTime": "18:30",
       "title": "크리스마스 만찬 (with 럭키드로우)",
@@ -172,7 +172,7 @@ window.CONTENT = {
     },
     {
       "id": 6,
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "time": "18:30",
       "endTime": null,
       "title": "드림타워 복귀 출발 및 해산",
