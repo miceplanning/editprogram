@@ -4,8 +4,7 @@
   =====================================================================
   36회차 content.js 구조를 그대로 따라 작성했습니다.
   editor.html을 열어 다시 수정하거나, 큰따옴표 안의 값을 직접 고쳐도 됩니다.
-  ※ 날짜 / 대표사진 / 설문 링크는 확인 후 수정해주세요.
-     (대표사진은 37회차 사진이 준비되기 전까지 36회차 사진을 임시로 사용합니다.)
+  ※ 설문 링크는 확인 후 수정해주세요.
   =====================================================================
 */
 
@@ -25,7 +24,7 @@ window.CONTENT = {
     "location": false,
     "mission": false
   },
-  "heroImage": "../../images/36회차-대표사진-비치크리스마스.png",
+  "heroImage": "../../images/37회차-대표사진-크리스마스.webp",
   "heroImagePosition": "",
   "heroBanner": true,
   "heroTagline": "환상숲 곶자왈 힐링과 함께하는 한 해 마무리 크리스마스",
@@ -137,7 +136,7 @@ window.CONTENT = {
       "distance": null,
       "meal": null,
       "freeTimeRecommendation": null,
-      "photo": null,
+      "photo": "../../images/37회차-신성의숲.webp",
       "photoUpload": {
         "enabled": false,
         "formUrl": "",
