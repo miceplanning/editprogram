@@ -88,7 +88,7 @@ window.CONTENT = {
       "distance": null,
       "meal": null,
       "freeTimeRecommendation": null,
-      "photo": null,
+      "photo": "../../images/37회차-환상숲.webp",
       "photoUpload": {
         "enabled": false,
         "formUrl": "",
@@ -136,7 +136,7 @@ window.CONTENT = {
       "distance": null,
       "meal": null,
       "freeTimeRecommendation": null,
-      "photo": "../../images/37회차-신성의숲.webp",
+      "photo": null,
       "photoUpload": {
         "enabled": false,
         "formUrl": "",
