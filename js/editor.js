@@ -809,7 +809,10 @@ function buildExportObject() {
         title: m.title || "",
         description: m.description || "",
         videoUrl: m.videoUrl || "",
-        formUrl: m.formUrl || ""
+        formUrl: m.formUrl || "",
+        // 예시 사진(images)과 제출 버튼 숨김(hideForm)은 편집기 화면이 없어 그대로 보존합니다.
+        ...(m.images && m.images.length ? { images: m.images } : {}),
+        ...(m.hideForm ? { hideForm: true } : {})
       }))
     },
     // 미로 미션(maze) 설정은 편집기 화면이 없어 content.js에 있던 값을 그대로 보존합니다.

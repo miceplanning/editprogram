@@ -227,8 +227,43 @@ window.CONTENT = {
     "notice": "자유시간(14:00~15:00) 안에 촬영을 마쳐주세요. 미션 사진을 모두 찍은 뒤, 팀 대표 한 명이 구글폼에 한 번만 제출하면 됩니다. (구글 로그인 필요)",
     "items": [
       {
-        "title": "팀별 사진 미션",
-        "description": "미션 1. 팀명에 맞는 사진 찍기\n우리 팀의 이름이 잘 드러나는 사진을 찍어주세요.\n\n미션 2. 인플루언서 사진 찍기\n인플루언서가 된 것처럼 멋진 사진을 찍어주세요.\n\n미션 3. 미니 눈사람 만들기\n우리 팀을 닮은 미니 눈사람을 만들고 함께 사진을 찍어주세요.",
+        "title": "미션 1. 팀명에 맞는 사진 찍기",
+        "description": "우리 팀의 이름이 잘 드러나는 사진을 찍어주세요.",
+        "videoUrl": "",
+        "formUrl": "",
+        "hideForm": true
+      },
+      {
+        "title": "미션 2. 인플루언서 사진 찍기 (택1)",
+        "description": "아래 예시 3개 중 하나를 골라 똑같이 따라 찍어주세요. 사진을 누르면 크게 볼 수 있어요.",
+        "videoUrl": "",
+        "formUrl": "",
+        "hideForm": true,
+        "images": [
+          {
+            "src": "../../images/38회차-미션2-1-신발하트.webp",
+            "label": "① 신발 하트"
+          },
+          {
+            "src": "../../images/38회차-미션2-2-팔펼치기.webp",
+            "label": "② 팔 펼치기"
+          },
+          {
+            "src": "../../images/38회차-미션2-3-그림자얼굴.webp",
+            "label": "③ 그림자 얼굴"
+          }
+        ]
+      },
+      {
+        "title": "미션 3. 미니 눈사람 만들기",
+        "description": "우리 팀을 닮은 미니 눈사람을 만들고 함께 사진을 찍어주세요.",
+        "videoUrl": "",
+        "formUrl": "",
+        "hideForm": true
+      },
+      {
+        "title": "미션 제출",
+        "description": "미션 1~3 사진을 아래 구글폼 하나에 모두 올려주세요.",
         "videoUrl": "",
         "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdXlGnDT7G6bA9hweAU9yZqbIKTRGBgi3tqyWVR84mPsX3Naw/viewform"
       }
