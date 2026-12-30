@@ -177,7 +177,7 @@ window.CONTENT = {
       "location": "대광식당 → 드림타워",
       "mapUrl": "",
       "voteUrl": "",
-      "description": "18시 40분 대광식당에서 드림타워로 출발합니다. 이동 시간은 약 20분으로, 19시경 도착 예정입니다. 이동 중 만족도조사 참여 부탁드립니다. 오늘 하루 함께해주셔서 감사합니다!",
+      "description": "이동 중 만족도조사 참여 부탁드립니다. 오늘 하루 함께해주셔서 감사합니다!",
       "travelTimeToNext": null,
       "difficulty": null,
       "distance": null,
