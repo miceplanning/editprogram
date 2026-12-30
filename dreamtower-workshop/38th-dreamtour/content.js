@@ -105,7 +105,7 @@ window.CONTENT = {
       "location": "1100고지 → 대광식당",
       "mapUrl": "",
       "voteUrl": "",
-      "description": "1100고지에서 대광식당(제주시 중앙로23길 9)까지 버스로 약 40분 이동합니다.\n※ 에코랜드로 변경된 경우 15:05에 에코랜드에서 출발합니다.",
+      "description": "",
       "travelTimeToNext": null,
       "difficulty": null,
       "distance": null,
