@@ -101,7 +101,7 @@ window.CONTENT = {
       "date": "2027-01-07",
       "time": "15:00",
       "endTime": "15:40",
-      "title": "대광식당 이동",
+      "title": "이동",
       "location": "1100고지 → 대광식당",
       "mapUrl": "",
       "voteUrl": "",
@@ -126,10 +126,10 @@ window.CONTENT = {
       "time": "15:40",
       "endTime": "17:10",
       "title": "실내 레크레이션",
-      "location": "대광식당",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B4%91%EC%8B%9D%EB%8B%B9%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C23%EA%B8%B8%209",
+      "location": "",
+      "mapUrl": "",
       "voteUrl": "",
-      "description": "대광식당에서 1시간 30분 동안 실내 레크레이션을 진행합니다.",
+      "description": "1시간 30분 동안 실내 레크레이션을 진행합니다.",
       "travelTimeToNext": null,
       "difficulty": null,
       "distance": null,
@@ -153,13 +153,13 @@ window.CONTENT = {
       "location": "대광식당",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B4%91%EC%8B%9D%EB%8B%B9%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C23%EA%B8%B8%209",
       "voteUrl": "",
-      "description": "레크레이션이 끝난 뒤 같은 장소에서 1시간 30분 동안 저녁 식사를 함께합니다.",
+      "description": "레크레이션이 끝난 뒤 같은 장소에서 1시간 30분 동안 저녁 식사를 함께합니다.\n※ 갈비 사진은 참고용 이미지입니다. (갈비 사진: egg (Hong, Yun Seon), CC BY 2.0, 일부 잘라 사용)",
       "travelTimeToNext": null,
       "difficulty": null,
       "distance": null,
       "meal": null,
       "freeTimeRecommendation": null,
-      "photo": "../../images/38회차-대광식당-갈비-냉면.webp",
+      "photo": "../../images/38회차-갈비-냉면.webp",
       "photoUpload": {
         "enabled": false,
         "formUrl": "",
@@ -227,22 +227,10 @@ window.CONTENT = {
     "notice": "자유시간(14:00~15:00) 안에 촬영을 마쳐주세요. 미션 사진을 모두 찍은 뒤, 팀 대표 한 명이 구글폼에 한 번만 제출하면 됩니다. (구글 로그인 필요)",
     "items": [
       {
-        "title": "미션 1. 팀명에 맞는 사진 찍기",
-        "description": "우리 팀의 이름이 잘 드러나는 사진을 찍어주세요.",
+        "title": "팀별 사진 미션",
+        "description": "미션 1. 팀명에 맞는 사진 찍기\n우리 팀의 이름이 잘 드러나는 사진을 찍어주세요.\n\n미션 2. 인플루언서 사진 찍기\n인플루언서가 된 것처럼 멋진 사진을 찍어주세요.\n\n미션 3. 미정\n미션 내용은 추후 안내드리겠습니다.",
         "videoUrl": "",
         "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdXlGnDT7G6bA9hweAU9yZqbIKTRGBgi3tqyWVR84mPsX3Naw/viewform"
-      },
-      {
-        "title": "미션 2. 인플루언서 사진 찍기",
-        "description": "인플루언서가 된 것처럼 멋진 사진을 찍어주세요.",
-        "videoUrl": "",
-        "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdXlGnDT7G6bA9hweAU9yZqbIKTRGBgi3tqyWVR84mPsX3Naw/viewform"
-      },
-      {
-        "title": "미션 3. 미정",
-        "description": "미션 내용은 추후 안내드리겠습니다.",
-        "videoUrl": "",
-        "formUrl": ""
       }
     ]
   }
