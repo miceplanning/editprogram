@@ -241,8 +241,8 @@ window.CONTENT = {
             "label": "② 팔 펼치기"
           },
           {
-            "src": "../../images/38회차-미션2-3-그림자얼굴.webp",
-            "label": "③ 그림자 얼굴"
+            "src": "../../images/38회차-미션2-3-얼굴내밀기.webp",
+            "label": "③ 얼굴 내밀기"
           }
         ]
       },
