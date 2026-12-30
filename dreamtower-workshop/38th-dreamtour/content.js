@@ -81,7 +81,7 @@ window.CONTENT = {
       "location": "1100고지 휴게소",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=1100%EA%B3%A0%EC%A7%80%20%ED%9C%B4%EA%B2%8C%EC%86%8C",
       "voteUrl": "",
-      "description": "1시간 동안 1100고지의 설경을 자유롭게 관람하며 팀별 미션을 진행합니다.\n두꺼운 외투와 방수 장갑, 미끄럽지 않은 신발을 꼭 챙겨주세요.\n\n🚧 1100도로 통제 시 대체 장소: 에코랜드 테마파크\n• 드림타워 → 에코랜드 버스 약 40분 이동\n• 14:10~15:05 에코랜드 관람 및 자유시간\n• 15:05 대광식당으로 출발 (버스 약 35분), 15:40 이후 일정은 동일합니다.",
+      "description": "1시간 동안 1100고지의 설경을 자유롭게 관람하며 팀별 미션을 진행합니다.\n두꺼운 외투와 방수 장갑, 미끄럽지 않은 신발을 꼭 챙겨주세요.",
       "travelTimeToNext": null,
       "difficulty": null,
       "distance": null,
